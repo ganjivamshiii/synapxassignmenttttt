@@ -1,0 +1,32 @@
+FNOL - FIRST NOTICE OF LOSS
+=============================
+
+Policy Information:
+Policy Number: POL-2024-001234
+Policyholder Name: John Smith
+Effective Date: 01/01/2024 to 31/12/2024
+
+Incident Information:
+Date of Incident: 15/01/2025
+Time: 14:30
+Location: 123 Main Street, London, UK
+Description: Vehicle collision at traffic lights. Other vehicle ran red light.
+
+Involved Parties:
+Claimant: John Smith
+Claimant Contact: 07700555555
+Third Parties: ABC Motors Ltd
+Third Party Contact: 020-1234-5678
+
+Asset Details:
+Asset Type: Vehicle
+Asset ID: REG123ABC
+Estimated Damage: £8,500.00
+
+Additional Information:
+Claim Type: Motor
+Attachments: Photographs of damage, Police report, Medical report
+Initial Estimate: £8,500.00
+
+Notes:
+All necessary documentation has been provided. Police report reference number: RP-2025-001234.

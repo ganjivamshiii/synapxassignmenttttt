@@ -1,0 +1,31 @@
+FNOL - FIRST NOTICE OF LOSS
+=============================
+
+Policy Information:
+Policy Number: POL-2024-009012
+Policyholder Name: Michael Brown
+Effective Date: 15/03/2023 to 15/03/2024
+
+Incident Information:
+Date of Incident: 10/01/2025
+Time: 09:15
+Location: Industrial Estate, Building 5, Birmingham, UK
+Description: Employee sustained back injury while lifting heavy equipment. Immediate medical attention provided.
+
+Involved Parties:
+Claimant: Michael Brown
+Claimant Contact: 07788996633
+Third Parties: None
+
+Asset Details:
+Asset Type: Personal Injury
+Asset ID: N/A
+Estimated Damage: £15,000.00
+
+Additional Information:
+Claim Type: Injury - Workplace Accident
+Attachments: Medical report, Incident report, Witness statement, CCTV footage
+Initial Estimate: £15,000.00
+
+Notes:
+Medical examination completed. Claimant off work pending recovery. RIDDOR reportable incident.
